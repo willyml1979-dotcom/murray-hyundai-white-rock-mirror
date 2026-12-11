@@ -1,6 +1,6 @@
 {
   "dealership": "Murray Hyundai White Rock",
-  "generated_at": "2026-12-09T23:33:53",
+  "generated_at": "2026-12-10T22:23:05",
   "vehicle_count": 160,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -13,18 +13,7 @@
       "make": "Toyota",
       "model": "Camry",
       "condition": "used",
-      "price": 8500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 Hyundai Santa Fe Sport 2.0T SE | Heated Seats | Pano Roof | AS IS",
-      "vin": "5XYZUDLA1EG216187",
-      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/used/58b76820c805.html",
-      "year": 2014,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 6991.0,
+      "price": 7991.0,
       "price_currency": "CAD"
     },
     {
@@ -68,7 +57,7 @@
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 9991.0,
+      "price": 9900.0,
       "price_currency": "CAD"
     },
     {
@@ -123,7 +112,7 @@
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 16991.0,
+      "price": 16900.0,
       "price_currency": "CAD"
     },
     {
@@ -160,6 +149,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Alfa Romeo Stelvio Veloce",
+      "vin": "ZASPAKBN8N7D40812",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/used/2e13348f202d.html",
+      "year": 2022,
+      "make": "Alfa",
+      "model": "Romeo Stelvio Veloce",
+      "condition": "used",
+      "price": 28500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Hyundai Elantra Essential | Certified | Low KM",
       "vin": "KMHLM4AGXNU339056",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/used/3bcc1760c53d.html",
@@ -189,7 +189,7 @@
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "used",
-      "price": 30900.0,
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -288,7 +288,7 @@
       "make": "Ford",
       "model": "Edge",
       "condition": "used",
-      "price": 29900.0,
+      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
@@ -321,7 +321,7 @@
       "make": "Kia",
       "model": "Telluride",
       "condition": "used",
-      "price": 47700.0,
+      "price": 46437.0,
       "price_currency": "CAD"
     },
     {
@@ -343,7 +343,7 @@
       "make": "Nissan",
       "model": "Versa",
       "condition": "used",
-      "price": 19400.0,
+      "price": 18991.0,
       "price_currency": "CAD"
     },
     {
@@ -354,7 +354,7 @@
       "make": "Audi",
       "model": "Q5",
       "condition": "used",
-      "price": 52991.0,
+      "price": 52600.0,
       "price_currency": "CAD"
     },
     {
@@ -376,7 +376,7 @@
       "make": "Hyundai",
       "model": "IONIQ 5",
       "condition": "used",
-      "price": 64991.0,
+      "price": 62991.0,
       "price_currency": "CAD"
     },
     {
@@ -387,7 +387,7 @@
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 40900.0,
+      "price": 39991.0,
       "price_currency": "CAD"
     },
     {
@@ -431,7 +431,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "used",
-      "price": 42991.0,
+      "price": 42900.0,
       "price_currency": "CAD"
     },
     {
