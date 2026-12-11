@@ -1,7 +1,7 @@
 {
   "dealership": "Murray Hyundai White Rock",
-  "generated_at": "2026-12-10T22:23:05",
-  "vehicle_count": 160,
+  "generated_at": "2026-12-10T23:26:38",
+  "vehicle_count": 169,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -468,7 +468,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra PREFERRED",
+      "name": "2026 Hyundai Elantra Hybrid LUXURY",
+      "vin": "KMHLN4DJ9TU229522",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/978eeba36e15.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "condition": "new",
+      "price": 34249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Elantra Hybrid LUXURY",
+      "vin": "KMHLN4DJ4TU230481",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/a8dc002dba9a.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "condition": "new",
+      "price": 34249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Elantra PREFERRED w/Tech pkg",
       "vin": "KMHLM4DG5TU203247",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/0d7815c37346.html",
       "year": 2026,
@@ -479,7 +501,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra PREFERRED",
+      "name": "2026 Hyundai Elantra PREFERRED w/Tech pkg",
       "vin": "KMHLM4DG3TU286239",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/6530073b251b.html",
       "year": 2026,
@@ -534,7 +556,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona Electric PREFERRED",
+      "name": "2026 Hyundai Kona Electric PREFERRED w/Ultimate pkg",
       "vin": "KM8HE3A60TU039799",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/eadd3e75f9c3.html",
       "year": 2026,
@@ -556,7 +578,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona PREFERRED",
+      "name": "2026 Hyundai Kona PREFERRED w/Trend pkg",
       "vin": "KM8HCCAB1TU450082",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/eedd11e0f28b.html",
       "year": 2026,
@@ -1029,6 +1051,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Hyundai Tucson Hybrid N-LINE",
+      "vin": "KM8JCDD1XTU561689",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/8c2efba0f20f.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 46949.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Hybrid NIGHT EDITION",
+      "vin": "KM8JBDD15TU548528",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/efbbaa8706bc.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 45599.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Hyundai Tucson Plug-In Hybrid ULTIMATE",
       "vin": "KM8JDDD2XTU552481",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/fe1943c9e4ba.html",
@@ -1043,6 +1087,17 @@
       "name": "2026 Hyundai Tucson Plug-In Hybrid ULTIMATE",
       "vin": "KM8JDDD23TU549647",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/d9f7b01c49fa.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Plug-In Hybrid",
+      "condition": "new",
+      "price": 52099.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Plug-In Hybrid ULTIMATE",
+      "vin": "KM8JDDD21TU550179",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/eca92a7bb41f.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson Plug-In Hybrid",
@@ -1623,7 +1678,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED",
+      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED w/Trend pkg",
       "vin": "KM8P3DG19VU220177",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/8ccb07967d2b.html",
       "year": 2027,
@@ -1634,7 +1689,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED",
+      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED w/Trend pkg",
       "vin": "KM8P3DG14VU219566",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/97a9120fd6b6.html",
       "year": 2027,
@@ -1733,6 +1788,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED",
+      "vin": "KM8P3DG15VU235629",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/e86d1c24174c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 51899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid ULTIMATE CALLIGRAPHY",
+      "vin": "KM8P5DG18VU236073",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/181d2ac88a6c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 59999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid PREFERRED",
+      "vin": "KM8P3DG11VU236079",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/ce26b1098382.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 52249.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Sonata Hybrid ULTIMATE",
       "vin": "KMHL34JJ9VA192261",
       "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/35557178d721.html",
@@ -1763,6 +1851,17 @@
       "model": "Venue",
       "condition": "new",
       "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Venue PREFERRED",
+      "vin": "KMHRC8A3XVU512365",
+      "url": "https://willyml1979-dotcom.github.io/murray-hyundai-white-rock-mirror/new/da3e4d8647ce.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27899.0,
       "price_currency": "CAD"
     }
   ]
